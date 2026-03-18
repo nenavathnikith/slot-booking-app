@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Booked Slots</h2>
+
+<table border="1">
+<tr>
+<th>Time</th>
+<th>User</th>
+</tr>
+
+{% for row in data %}
+<tr>
+<td>{{ row.slot_time }}</td>
+<td>{{ row.user_name }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/">Back</a>
+
+</body>
+</html>
